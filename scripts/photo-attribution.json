@@ -1,0 +1,305 @@
+{
+  "gokarna": {
+    "image": "/photos/gokarna.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Om_beach_Gokarna.JPG",
+    "title": "Om beach Gokarna.JPG",
+    "author": "Axis of eran",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "murudeshwar": {
+    "image": "/photos/murudeshwar.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Murudeshwara_Shiva_Statue.jpg",
+    "title": "Murudeshwara Shiva Statue.jpg",
+    "author": "vivek raj from mangalore, india",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "yana": {
+    "image": "/photos/yana.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Yana_rock_cave.jpg",
+    "title": "Yana rock cave.jpg",
+    "author": "Brij2097",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "idagunji": {
+    "image": "/photos/idagunji.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Idagunji_Ganesh_Temple%27s_Entrance_-_panoramio.jpg",
+    "title": "Idagunji Ganesh Temple's Entrance - panoramio.jpg",
+    "author": "Deepak Patil",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "vibhuti-falls": {
+    "image": "/photos/vibhuti-falls.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:VIBHUTI_FALLS.jpg",
+    "title": "VIBHUTI FALLS.jpg",
+    "author": "Keshu",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "query": "Vibhuti Falls Karnataka"
+  },
+  "magod-falls": null,
+  "jog-falls": {
+    "image": "/photos/jog-falls.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Jog_Falls_05092016.jpg",
+    "title": "Jog Falls 05092016.jpg",
+    "author": "Nikhilb239",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "query": "Jog Falls"
+  },
+  "dandeli": {
+    "image": "/photos/dandeli.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Dandeli%2C_River_Kali.jpg",
+    "title": "Dandeli, River Kali.jpg",
+    "author": "Vaibhavipakhare",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "karwar": {
+    "image": "/photos/karwar.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Karwar_Beach%2C_Karnataka.jpg",
+    "title": "Karwar Beach, Karnataka.jpg",
+    "author": "DeepakBerwal12",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "mirjan-fort": {
+    "image": "/photos/mirjan-fort.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mirjan_Fort%2C_Karnataka_%2896066%29.jpg",
+    "title": "Mirjan Fort, Karnataka (96066).jpg",
+    "author": "Prajna gopal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "apsarakonda": {
+    "image": "/photos/apsarakonda.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:ApsarakondaTemple.JPG",
+    "title": "ApsarakondaTemple.JPG",
+    "author": "Isroman.san",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sathodi-falls": null,
+  "unchalli-falls": {
+    "image": "/photos/unchalli-falls.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Unchalli_falls_SIRSI.png",
+    "title": "Unchalli falls SIRSI.png",
+    "author": "UnitedUK",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "query": "Unchalli Falls"
+  },
+  "devbagh-beach": null,
+  "honnavar": {
+    "image": "/photos/honnavar.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_11.jpg",
+    "title": "PXL 20260104 053515762.MP Honnavar Backwater Boating at Badagani River and Mangrove Forest 11.jpg",
+    "author": "Sourabh.biswas003",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "udupi-krishna-temple": {
+    "image": "/photos/udupi-krishna-temple.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Udupi_Krishna_Mandira.jpg",
+    "title": "Udupi Krishna Mandira.jpg",
+    "author": "Sathya Pramodha",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "malpe-beach": {
+    "image": "/photos/malpe-beach.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Malpe-beach.jpg",
+    "title": "Malpe-beach.jpg",
+    "author": "Akshatha prabhu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "st-marys-island": null,
+  "kapu-beach": null,
+  "maravanthe-beach": {
+    "image": "/photos/maravanthe-beach.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Maravanthe_Beach_3.jpg",
+    "title": "Maravanthe Beach 3.jpg",
+    "author": "JosephAssisFernandes",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "query": "Maravanthe beach"
+  },
+  "kollur-mookambika-temple": {
+    "image": "/photos/kollur-mookambika-temple.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mookambika_Temple%2C_Kollur.jpg",
+    "title": "Mookambika Temple, Kollur.jpg",
+    "author": "Vinayaraj",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "dharmasthala": {
+    "image": "/photos/dharmasthala.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Sri_Manjunatha_Swamy_Temple,_Dharmasthala,_Karnataka_04.jpg",
+    "title": "Sri Manjunatha Swamy Temple, Dharmasthala, Karnataka 04.jpg",
+    "author": "A.Murali",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "query": "Dharmasthala Manjunatha temple"
+  },
+  "kukke-subramanya": null,
+  "mangaluru": null,
+  "madikeri": {
+    "image": "/photos/madikeri.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Raja%27s_seat_madikeri.jpg",
+    "title": "Raja's seat madikeri.jpg",
+    "author": "Vijayakumarblathur",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "abbey-falls": {
+    "image": "/photos/abbey-falls.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:ABBEY_FALLS_%2CCOORG_%2CKARNATAKA.jpg",
+    "title": "ABBEY FALLS ,COORG ,KARNATAKA.jpg",
+    "author": "AmanDshutterbug",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "rajas-seat": {
+    "image": "/photos/rajas-seat.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Raja%27s_seat_madikeri.jpg",
+    "title": "Raja's seat madikeri.jpg",
+    "author": "Vijayakumarblathur",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "dubare": null,
+  "mandalpatti": null,
+  "talacauvery": null,
+  "nisargadhama": null,
+  "iruppu-falls": null,
+  "mysore-palace": {
+    "image": "/photos/mysore-palace.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mysore-Palace.jpg",
+    "title": "Mysore-Palace.jpg",
+    "author": "Baswameenakshi",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "chamundi-hills": null,
+  "brindavan-gardens": null,
+  "srirangapatna": null,
+  "krs-dam": null,
+  "bandipur": {
+    "image": "/photos/bandipur.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bandipur_National_Park%2C_Karnataka%2C_Nature.jpg",
+    "title": "Bandipur National Park, Karnataka, Nature.jpg",
+    "author": "Abhijeet1011",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "biligiri-ranga-hills": null,
+  "mullayanagiri": {
+    "image": "/photos/mullayanagiri.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mullayanagiri_in_Chikmagalur_district_of_Karnataka.jpg",
+    "title": "Mullayanagiri in Chikmagalur district of Karnataka.jpg",
+    "author": "RakeshRaju M",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "baba-budangiri": null,
+  "kemmanagundi": null,
+  "hebbe-falls": null,
+  "kudremukh": null,
+  "agumbe": null,
+  "kodachadri": {
+    "image": "/photos/kodachadri.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Kodachadri.JPG",
+    "title": "Kodachadri.JPG",
+    "author": "Magentic Manifestations",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "kundadri": null,
+  "sakrebailu": null,
+  "hampi": {
+    "image": "/photos/hampi.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Stone_Chariot_at_Hampi%2C_Karnataka.jpg",
+    "title": "Stone Chariot at Hampi, Karnataka.jpg",
+    "author": "Abhinandan Patil",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "vijaya-vittala-temple": null,
+  "stone-chariot": {
+    "image": "/photos/stone-chariot.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Stone_Chariot_at_Hampi%2C_Karnataka.jpg",
+    "title": "Stone Chariot at Hampi, Karnataka.jpg",
+    "author": "Abhinandan Patil",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "anegundi": null,
+  "badami": {
+    "image": "/photos/badami.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:BadamiCaves87.JPG",
+    "title": "BadamiCaves87.JPG",
+    "author": "Sanyam Bahga",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "aihole": null,
+  "pattadakal": null,
+  "gol-gumbaz": {
+    "image": "/photos/gol-gumbaz.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Gol_Gumbaz.jpg",
+    "title": "Gol Gumbaz.jpg",
+    "author": "Amith",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "bidar-fort": null,
+  "lakkundi": null,
+  "kudalasangama": {
+    "image": "/photos/kudalasangama.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Kudalasangama.jpg",
+    "title": "Kudalasangama.jpg",
+    "author": "Manjunath nikt at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  "bangalore-palace": null,
+  "lalbagh": null,
+  "cubbon-park": null,
+  "nandi-hills": null,
+  "skandagiri": {
+    "image": "/photos/skandagiri.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Skandagiri.jpg",
+    "title": "Skandagiri.jpg",
+    "author": "Vijets at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  "mekedatu": {
+    "image": "/photos/mekedatu.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mekedat.jpg",
+    "title": "Mekedat.jpg",
+    "author": "Madzmadz. Madzmadz at en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "shivagange": null,
+  "savandurga": null,
+  "belur": null,
+  "halebidu": null,
+  "shravanabelagola": null,
+  "melukote": {
+    "image": "/photos/melukote.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Melukotetemple.jpg",
+    "title": "Melukotetemple.jpg",
+    "author": "Philanthropist 1",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "chitradurga-fort": null,
+  "devarayanadurga": null,
+  "mm-hills": null
+}

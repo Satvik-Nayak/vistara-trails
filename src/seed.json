@@ -1,0 +1,1667 @@
+{
+  "destinations": [
+    {
+      "id": "gokarna",
+      "name": "Gokarna",
+      "kn": "ಗೋಕರ್ಣ",
+      "region": "Uttara Kannada & North Karnataka",
+      "categories": [
+        "Beach",
+        "Temple",
+        "Family"
+      ],
+      "location": "Gokarna, Uttara Kannada",
+      "description": "A sacred coastal town where temple lanes lead to Om Beach, Kudle Beach and quiet headlands.",
+      "image": "/photos/gokarna.webp",
+      "attribution": {
+        "image": "/photos/gokarna.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Om_beach_Gokarna.JPG",
+        "title": "Om beach Gokarna.JPG",
+        "author": "Axis of eran",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "murudeshwar",
+      "name": "Murudeshwar",
+      "kn": "ಮುರುಡೇಶ್ವರ",
+      "region": "Uttara Kannada & North Karnataka",
+      "categories": [
+        "Temple",
+        "Beach",
+        "Family"
+      ],
+      "location": "Bhatkal taluk, Uttara Kannada",
+      "description": "A spectacular Shiva temple complex on a seaside peninsula, known for its towering statue and coastal views.",
+      "image": "/photos/murudeshwar.webp",
+      "attribution": {
+        "image": "/photos/murudeshwar.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Murudeshwara_Shiva_Statue.jpg",
+        "title": "Murudeshwara Shiva Statue.jpg",
+        "author": "vivek raj from mangalore, india",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "yana",
+      "name": "Yana",
+      "kn": "ಯಾಣ",
+      "region": "Uttara Kannada & North Karnataka",
+      "categories": [
+        "Adventure",
+        "Nature",
+        "Temple"
+      ],
+      "location": "Kumta taluk, Uttara Kannada",
+      "description": "Walk through forest to the dramatic dark limestone formations of Bhairaveshwara and Mohini peaks.",
+      "image": "/photos/yana.webp",
+      "attribution": {
+        "image": "/photos/yana.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Yana_rock_cave.jpg",
+        "title": "Yana rock cave.jpg",
+        "author": "Brij2097",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "idagunji",
+      "name": "Idagunji",
+      "kn": "ಇಡಗುಂಜಿ",
+      "region": "Uttara Kannada & North Karnataka",
+      "categories": [
+        "Temple",
+        "Family"
+      ],
+      "location": "Honnavar taluk, Uttara Kannada",
+      "description": "A revered Ganesha temple in a peaceful village, a meaningful stop on a coastal pilgrimage.",
+      "image": "/photos/idagunji.webp",
+      "attribution": {
+        "image": "/photos/idagunji.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Idagunji_Ganesh_Temple%27s_Entrance_-_panoramio.jpg",
+        "title": "Idagunji Ganesh Temple's Entrance - panoramio.jpg",
+        "author": "Deepak Patil",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "vibhuti-falls",
+      "name": "Vibhuti Falls",
+      "kn": "ವಿಭೂತಿ ಜಲಪಾತ",
+      "region": "Uttara Kannada & North Karnataka",
+      "categories": [
+        "Waterfall",
+        "Nature",
+        "Adventure"
+      ],
+      "location": "Near Yana, Uttara Kannada",
+      "description": "A forest waterfall near Yana, with a beautiful approach through the Western Ghats.",
+      "image": "/photos/vibhuti-falls.webp",
+      "attribution": {
+        "image": "/photos/vibhuti-falls.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:VIBHUTI_FALLS.jpg",
+        "title": "VIBHUTI FALLS.jpg",
+        "author": "Keshu",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "query": "Vibhuti Falls Karnataka"
+      },
+      "active": 1
+    },
+    {
+      "id": "magod-falls",
+      "name": "Magod Falls",
+      "kn": "ಮಾಗೋಡು ಜಲಪಾತ",
+      "region": "Uttara Kannada & North Karnataka",
+      "categories": [
+        "Waterfall",
+        "Nature"
+      ],
+      "location": "Yellapur taluk, Uttara Kannada",
+      "description": "The Bedti River descends into a deep, forested valley, best enjoyed from designated viewpoints.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "jog-falls",
+      "name": "Jog Falls",
+      "kn": "ಜೋಗ ಜಲಪಾತ",
+      "region": "Uttara Kannada & North Karnataka",
+      "categories": [
+        "Waterfall",
+        "Nature",
+        "Family"
+      ],
+      "location": "Sagara taluk, Shivamogga",
+      "description": "The Sharavathi River plunges over a dramatic cliff in four streams; monsoon and post-monsoon views vary.",
+      "image": "/photos/jog-falls.webp",
+      "attribution": {
+        "image": "/photos/jog-falls.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Jog_Falls_05092016.jpg",
+        "title": "Jog Falls 05092016.jpg",
+        "author": "Nikhilb239",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "query": "Jog Falls"
+      },
+      "active": 1
+    },
+    {
+      "id": "dandeli",
+      "name": "Dandeli",
+      "kn": "ದಾಂಡೇಲಿ",
+      "region": "Uttara Kannada & North Karnataka",
+      "categories": [
+        "Adventure",
+        "Nature",
+        "Family"
+      ],
+      "location": "Dandeli, Uttara Kannada",
+      "description": "A forest and river destination known for nature stays and Kali River activities with authorised operators.",
+      "image": "/photos/dandeli.webp",
+      "attribution": {
+        "image": "/photos/dandeli.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Dandeli%2C_River_Kali.jpg",
+        "title": "Dandeli, River Kali.jpg",
+        "author": "Vaibhavipakhare",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "karwar",
+      "name": "Karwar",
+      "kn": "ಕಾರವಾರ",
+      "region": "Uttara Kannada & North Karnataka",
+      "categories": [
+        "Beach",
+        "Nature",
+        "Family"
+      ],
+      "location": "Karwar, Uttara Kannada",
+      "description": "A coastal town of broad beaches, estuary scenery and island views where the Kali meets the sea.",
+      "image": "/photos/karwar.webp",
+      "attribution": {
+        "image": "/photos/karwar.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Karwar_Beach%2C_Karnataka.jpg",
+        "title": "Karwar Beach, Karnataka.jpg",
+        "author": "DeepakBerwal12",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "mirjan-fort",
+      "name": "Mirjan Fort",
+      "kn": "ಮಿರ್ಜಾನ್ ಕೋಟೆ",
+      "region": "Uttara Kannada & North Karnataka",
+      "categories": [
+        "Heritage",
+        "Family"
+      ],
+      "location": "Near Kumta, Uttara Kannada",
+      "description": "Explore laterite ramparts, courtyards and mossy walls of this historic coastal fort.",
+      "image": "/photos/mirjan-fort.webp",
+      "attribution": {
+        "image": "/photos/mirjan-fort.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Mirjan_Fort%2C_Karnataka_%2896066%29.jpg",
+        "title": "Mirjan Fort, Karnataka (96066).jpg",
+        "author": "Prajna gopal",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "apsarakonda",
+      "name": "Apsarakonda",
+      "kn": "ಅಪ್ಸರಕೊಂಡ",
+      "region": "Uttara Kannada & North Karnataka",
+      "categories": [
+        "Waterfall",
+        "Beach",
+        "Nature"
+      ],
+      "location": "Near Honnavar, Uttara Kannada",
+      "description": "A coastal hill with a small waterfall, gardens and viewpoints over the Arabian Sea.",
+      "image": "/photos/apsarakonda.webp",
+      "attribution": {
+        "image": "/photos/apsarakonda.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:ApsarakondaTemple.JPG",
+        "title": "ApsarakondaTemple.JPG",
+        "author": "Isroman.san",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "active": 1
+    },
+    {
+      "id": "sathodi-falls",
+      "name": "Sathodi Falls",
+      "kn": "ಸಾತೋಡಿ ಜಲಪಾತ",
+      "region": "Uttara Kannada & North Karnataka",
+      "categories": [
+        "Waterfall",
+        "Nature",
+        "Adventure"
+      ],
+      "location": "Yellapur taluk, Uttara Kannada",
+      "description": "Forest streams converge into a scenic cascade; access is subject to weather and forest conditions.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "unchalli-falls",
+      "name": "Unchalli Falls",
+      "kn": "ಉಂಚಳ್ಳಿ ಜಲಪಾತ",
+      "region": "Uttara Kannada & North Karnataka",
+      "categories": [
+        "Waterfall",
+        "Nature"
+      ],
+      "location": "Siddapur taluk, Uttara Kannada",
+      "description": "The Aghanashini River tumbles into a steep gorge, framed by dense greenery.",
+      "image": "/photos/unchalli-falls.webp",
+      "attribution": {
+        "image": "/photos/unchalli-falls.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Unchalli_falls_SIRSI.png",
+        "title": "Unchalli falls SIRSI.png",
+        "author": "UnitedUK",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "query": "Unchalli Falls"
+      },
+      "active": 1
+    },
+    {
+      "id": "devbagh-beach",
+      "name": "Devbagh Beach",
+      "kn": "ದೇವಬಾಗ್ ಕಡಲತೀರ",
+      "region": "Uttara Kannada & North Karnataka",
+      "categories": [
+        "Beach",
+        "Nature",
+        "Family"
+      ],
+      "location": "Near Karwar, Uttara Kannada",
+      "description": "A serene stretch of coastline near the Kali estuary, with forest fringes and sea breezes.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "honnavar",
+      "name": "Honnavar",
+      "kn": "ಹೊನ್ನಾವರ",
+      "region": "Uttara Kannada & North Karnataka",
+      "categories": [
+        "Beach",
+        "Nature",
+        "Family"
+      ],
+      "location": "Honnavar, Uttara Kannada",
+      "description": "Discover river backwaters, mangrove boardwalks and the coastline near the Sharavathi estuary.",
+      "image": "/photos/honnavar.webp",
+      "attribution": {
+        "image": "/photos/honnavar.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_11.jpg",
+        "title": "PXL 20260104 053515762.MP Honnavar Backwater Boating at Badagani River and Mangrove Forest 11.jpg",
+        "author": "Sourabh.biswas003",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "udupi-krishna-temple",
+      "name": "Udupi Krishna Temple",
+      "kn": "ಉಡುಪಿ ಶ್ರೀಕೃಷ್ಣ ಮಠ",
+      "region": "Udupi & Dakshina Kannada",
+      "categories": [
+        "Temple",
+        "Heritage",
+        "Family"
+      ],
+      "location": "Udupi, Udupi district",
+      "description": "A historic Krishna pilgrimage site with distinctive traditions and bustling temple streets.",
+      "image": "/photos/udupi-krishna-temple.webp",
+      "attribution": {
+        "image": "/photos/udupi-krishna-temple.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Udupi_Krishna_Mandira.jpg",
+        "title": "Udupi Krishna Mandira.jpg",
+        "author": "Sathya Pramodha",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "malpe-beach",
+      "name": "Malpe Beach",
+      "kn": "ಮಲ್ಪೆ ಕಡಲತೀರ",
+      "region": "Udupi & Dakshina Kannada",
+      "categories": [
+        "Beach",
+        "Family"
+      ],
+      "location": "Malpe, Udupi district",
+      "description": "A popular sandy beach and fishing harbour, and a gateway to nearby island excursions when operating.",
+      "image": "/photos/malpe-beach.webp",
+      "attribution": {
+        "image": "/photos/malpe-beach.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Malpe-beach.jpg",
+        "title": "Malpe-beach.jpg",
+        "author": "Akshatha prabhu",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "st-marys-island",
+      "name": "St. Mary's Island",
+      "kn": "ಸೇಂಟ್ ಮೇರೀಸ್ ದ್ವೀಪ",
+      "region": "Udupi & Dakshina Kannada",
+      "categories": [
+        "Beach",
+        "Nature",
+        "Family"
+      ],
+      "location": "Off Malpe, Udupi district",
+      "description": "An island group celebrated for extraordinary columnar basalt formations; boat access is seasonal.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "kapu-beach",
+      "name": "Kapu Beach",
+      "kn": "ಕಾಪು ಕಡಲತೀರ",
+      "region": "Udupi & Dakshina Kannada",
+      "categories": [
+        "Beach",
+        "Family"
+      ],
+      "location": "Kapu, Udupi district",
+      "description": "Sunset views, coastal rocks and an iconic lighthouse make Kapu a memorable seaside stop.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "maravanthe-beach",
+      "name": "Maravanthe Beach",
+      "kn": "ಮರವಂತೆ ಕಡಲತೀರ",
+      "region": "Udupi & Dakshina Kannada",
+      "categories": [
+        "Beach",
+        "Nature",
+        "Family"
+      ],
+      "location": "Kundapura taluk, Udupi district",
+      "description": "A remarkable coastal stretch with the Arabian Sea on one side and the Souparnika River on the other.",
+      "image": "/photos/maravanthe-beach.webp",
+      "attribution": {
+        "image": "/photos/maravanthe-beach.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Maravanthe_Beach_3.jpg",
+        "title": "Maravanthe Beach 3.jpg",
+        "author": "JosephAssisFernandes",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "query": "Maravanthe beach"
+      },
+      "active": 1
+    },
+    {
+      "id": "kollur-mookambika-temple",
+      "name": "Kollur Mookambika Temple",
+      "kn": "ಕೊಲ್ಲೂರು ಮೂಕಾಂಬಿಕಾ ದೇವಾಲಯ",
+      "region": "Udupi & Dakshina Kannada",
+      "categories": [
+        "Temple",
+        "Family"
+      ],
+      "location": "Kollur, Udupi district",
+      "description": "A major Shakti pilgrimage centre nestled in the foothills of the Western Ghats.",
+      "image": "/photos/kollur-mookambika-temple.webp",
+      "attribution": {
+        "image": "/photos/kollur-mookambika-temple.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Mookambika_Temple%2C_Kollur.jpg",
+        "title": "Mookambika Temple, Kollur.jpg",
+        "author": "Vinayaraj",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "dharmasthala",
+      "name": "Dharmasthala",
+      "kn": "ಧರ್ಮಸ್ಥಳ",
+      "region": "Udupi & Dakshina Kannada",
+      "categories": [
+        "Temple",
+        "Heritage",
+        "Family"
+      ],
+      "location": "Belthangady taluk, Dakshina Kannada",
+      "description": "A prominent pilgrimage town centred on the Manjunatha temple and a tradition of service.",
+      "image": "/photos/dharmasthala.webp",
+      "attribution": {
+        "image": "/photos/dharmasthala.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Sri_Manjunatha_Swamy_Temple,_Dharmasthala,_Karnataka_04.jpg",
+        "title": "Sri Manjunatha Swamy Temple, Dharmasthala, Karnataka 04.jpg",
+        "author": "A.Murali",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "query": "Dharmasthala Manjunatha temple"
+      },
+      "active": 1
+    },
+    {
+      "id": "kukke-subramanya",
+      "name": "Kukke Subramanya",
+      "kn": "ಕುಕ್ಕೆ ಸುಬ್ರಹ್ಮಣ್ಯ",
+      "region": "Udupi & Dakshina Kannada",
+      "categories": [
+        "Temple",
+        "Nature",
+        "Family"
+      ],
+      "location": "Subramanya, Dakshina Kannada",
+      "description": "A famous pilgrimage destination beneath the forested hills of the Western Ghats.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "mangaluru",
+      "name": "Mangaluru",
+      "kn": "ಮಂಗಳೂರು",
+      "region": "Udupi & Dakshina Kannada",
+      "categories": [
+        "Beach",
+        "Heritage",
+        "Family"
+      ],
+      "location": "Mangaluru, Dakshina Kannada",
+      "description": "A lively coastal city with temples, churches, beaches and a distinctive food culture.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "madikeri",
+      "name": "Madikeri",
+      "kn": "ಮಡಿಕೇರಿ",
+      "region": "Coorg",
+      "categories": [
+        "Hill",
+        "Nature",
+        "Heritage",
+        "Family"
+      ],
+      "location": "Madikeri, Kodagu",
+      "description": "The hill-town heart of Coorg, surrounded by coffee estates, forest views and winding roads.",
+      "image": "/photos/madikeri.webp",
+      "attribution": {
+        "image": "/photos/madikeri.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Raja%27s_seat_madikeri.jpg",
+        "title": "Raja's seat madikeri.jpg",
+        "author": "Vijayakumarblathur",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "abbey-falls",
+      "name": "Abbey Falls",
+      "kn": "ಅಬ್ಬಿ ಜಲಪಾತ",
+      "region": "Coorg",
+      "categories": [
+        "Waterfall",
+        "Nature",
+        "Family"
+      ],
+      "location": "Near Madikeri, Kodagu",
+      "description": "A cascade tucked into lush plantations, reached by a walking path and viewing area.",
+      "image": "/photos/abbey-falls.webp",
+      "attribution": {
+        "image": "/photos/abbey-falls.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:ABBEY_FALLS_%2CCOORG_%2CKARNATAKA.jpg",
+        "title": "ABBEY FALLS ,COORG ,KARNATAKA.jpg",
+        "author": "AmanDshutterbug",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "rajas-seat",
+      "name": "Raja's Seat",
+      "kn": "ರಾಜಾ ಸೀಟ್",
+      "region": "Coorg",
+      "categories": [
+        "Hill",
+        "Nature",
+        "Family"
+      ],
+      "location": "Madikeri, Kodagu",
+      "description": "A landscaped viewpoint looking across valleys and misty hills, popular at sunset.",
+      "image": "/photos/rajas-seat.webp",
+      "attribution": {
+        "image": "/photos/rajas-seat.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Raja%27s_seat_madikeri.jpg",
+        "title": "Raja's seat madikeri.jpg",
+        "author": "Vijayakumarblathur",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "dubare",
+      "name": "Dubare",
+      "kn": "ದುಬಾರೆ",
+      "region": "Coorg",
+      "categories": [
+        "Nature",
+        "Adventure",
+        "Family"
+      ],
+      "location": "Near Kushalnagar, Kodagu",
+      "description": "A riverside forest area known for its elephant camp and guided nature experiences.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "mandalpatti",
+      "name": "Mandalpatti",
+      "kn": "ಮಂಡಲ್ಪಟ್ಟಿ",
+      "region": "Coorg",
+      "categories": [
+        "Hill",
+        "Adventure",
+        "Nature"
+      ],
+      "location": "Near Madikeri, Kodagu",
+      "description": "An elevated grassland viewpoint with sweeping hills; local access rules and jeep arrangements vary.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "talacauvery",
+      "name": "Talacauvery",
+      "kn": "ತಲಕಾವೇರಿ",
+      "region": "Coorg",
+      "categories": [
+        "Temple",
+        "Hill",
+        "Nature"
+      ],
+      "location": "Brahmagiri Hills, Kodagu",
+      "description": "A sacred site associated with the source of the Kaveri River, set amid forested hills.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "nisargadhama",
+      "name": "Nisargadhama",
+      "kn": "ನಿಸರ್ಗಧಾಮ",
+      "region": "Coorg",
+      "categories": [
+        "Nature",
+        "Family"
+      ],
+      "location": "Near Kushalnagar, Kodagu",
+      "description": "A green island park on the Kaveri with bamboo groves and family-friendly walking paths.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "iruppu-falls",
+      "name": "Iruppu Falls",
+      "kn": "ಇರ್ಪು ಜಲಪಾತ",
+      "region": "Coorg",
+      "categories": [
+        "Waterfall",
+        "Nature",
+        "Adventure"
+      ],
+      "location": "Brahmagiri Hills, Kodagu",
+      "description": "A forest cascade near the Brahmagiri range, reached through a scenic walking trail.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "mysore-palace",
+      "name": "Mysore Palace",
+      "kn": "ಮೈಸೂರು ಅರಮನೆ",
+      "region": "Mysore & Chamarajanagar",
+      "categories": [
+        "Heritage",
+        "Family"
+      ],
+      "location": "Mysuru, Mysuru district",
+      "description": "The architectural centrepiece of Mysuru, renowned for ornate interiors and royal heritage.",
+      "image": "/photos/mysore-palace.webp",
+      "attribution": {
+        "image": "/photos/mysore-palace.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Mysore-Palace.jpg",
+        "title": "Mysore-Palace.jpg",
+        "author": "Baswameenakshi",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "chamundi-hills",
+      "name": "Chamundi Hills",
+      "kn": "ಚಾಮುಂಡಿ ಬೆಟ್ಟ",
+      "region": "Mysore & Chamarajanagar",
+      "categories": [
+        "Temple",
+        "Hill",
+        "Family"
+      ],
+      "location": "Mysuru, Mysuru district",
+      "description": "The hilltop Chamundeshwari temple overlooks Mysuru and is an important pilgrimage destination.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "brindavan-gardens",
+      "name": "Brindavan Gardens",
+      "kn": "ಬೃಂದಾವನ ಉದ್ಯಾನ",
+      "region": "Mysore & Chamarajanagar",
+      "categories": [
+        "Nature",
+        "Family"
+      ],
+      "location": "Near KRS, Mandya district",
+      "description": "Formal gardens and fountains beside the KRS reservoir, with evening experiences subject to operation.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "srirangapatna",
+      "name": "Srirangapatna",
+      "kn": "ಶ್ರೀರಂಗಪಟ್ಟಣ",
+      "region": "Mysore & Chamarajanagar",
+      "categories": [
+        "Temple",
+        "Heritage",
+        "Family"
+      ],
+      "location": "Srirangapatna, Mandya district",
+      "description": "An island town on the Kaveri with historic monuments and the Ranganathaswamy temple.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "krs-dam",
+      "name": "KRS Dam",
+      "kn": "ಕೆಆರ್‌ಎಸ್ ಅಣೆಕಟ್ಟು",
+      "region": "Mysore & Chamarajanagar",
+      "categories": [
+        "Nature",
+        "Heritage",
+        "Family"
+      ],
+      "location": "Krishnarajasagara, Mandya district",
+      "description": "A historic reservoir and engineering landmark on the Kaveri, viewed from permitted public areas.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "bandipur",
+      "name": "Bandipur",
+      "kn": "ಬಂಡೀಪುರ",
+      "region": "Mysore & Chamarajanagar",
+      "categories": [
+        "Nature",
+        "Adventure",
+        "Family"
+      ],
+      "location": "Gundlupet taluk, Chamarajanagar",
+      "description": "A protected tiger reserve and forest landscape; wildlife safaris depend on official permits and availability.",
+      "image": "/photos/bandipur.webp",
+      "attribution": {
+        "image": "/photos/bandipur.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Bandipur_National_Park%2C_Karnataka%2C_Nature.jpg",
+        "title": "Bandipur National Park, Karnataka, Nature.jpg",
+        "author": "Abhijeet1011",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "biligiri-ranga-hills",
+      "name": "Biligiri Ranga Hills",
+      "kn": "ಬಿಳಿಗಿರಿರಂಗನ ಬೆಟ್ಟ",
+      "region": "Mysore & Chamarajanagar",
+      "categories": [
+        "Hill",
+        "Nature",
+        "Temple"
+      ],
+      "location": "Yelandur taluk, Chamarajanagar",
+      "description": "A hill range at the meeting of the Eastern and Western Ghats, known for forest and a hilltop temple.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "mullayanagiri",
+      "name": "Mullayanagiri",
+      "kn": "ಮುಳ್ಳಯ್ಯನಗಿರಿ",
+      "region": "Chikkamagaluru & Shivamogga",
+      "categories": [
+        "Hill",
+        "Adventure",
+        "Nature"
+      ],
+      "location": "Near Chikkamagaluru",
+      "description": "Karnataka's highest peak offers elevated views and mountain walks in suitable weather.",
+      "image": "/photos/mullayanagiri.webp",
+      "attribution": {
+        "image": "/photos/mullayanagiri.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Mullayanagiri_in_Chikmagalur_district_of_Karnataka.jpg",
+        "title": "Mullayanagiri in Chikmagalur district of Karnataka.jpg",
+        "author": "RakeshRaju M",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "baba-budangiri",
+      "name": "Baba Budangiri",
+      "kn": "ಬಾಬಾ ಬುಡನ್‌ಗಿರಿ",
+      "region": "Chikkamagaluru & Shivamogga",
+      "categories": [
+        "Hill",
+        "Temple",
+        "Nature"
+      ],
+      "location": "Chikkamagaluru district",
+      "description": "A mountain range with coffee country, green slopes and a revered shrine.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "kemmanagundi",
+      "name": "Kemmanagundi",
+      "kn": "ಕೆಮ್ಮಣ್ಣುಗುಂಡಿ",
+      "region": "Chikkamagaluru & Shivamogga",
+      "categories": [
+        "Hill",
+        "Nature",
+        "Family"
+      ],
+      "location": "Tarikere taluk, Chikkamagaluru",
+      "description": "A cool hill station of gardens, viewpoints and surrounding forested valleys.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "hebbe-falls",
+      "name": "Hebbe Falls",
+      "kn": "ಹೆಬ್ಬೆ ಜಲಪಾತ",
+      "region": "Chikkamagaluru & Shivamogga",
+      "categories": [
+        "Waterfall",
+        "Nature",
+        "Adventure"
+      ],
+      "location": "Near Kemmanagundi, Chikkamagaluru",
+      "description": "A waterfall in thick forest and coffee country, with access subject to local rules.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "kudremukh",
+      "name": "Kudremukh",
+      "kn": "ಕುದುರೆಮುಖ",
+      "region": "Chikkamagaluru & Shivamogga",
+      "categories": [
+        "Hill",
+        "Adventure",
+        "Nature"
+      ],
+      "location": "Chikkamagaluru district",
+      "description": "Rolling grass-covered peaks and protected forests; trekking requires appropriate permissions.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "agumbe",
+      "name": "Agumbe",
+      "kn": "ಆಗುಂಬೆ",
+      "region": "Chikkamagaluru & Shivamogga",
+      "categories": [
+        "Hill",
+        "Nature",
+        "Adventure"
+      ],
+      "location": "Thirthahalli taluk, Shivamogga",
+      "description": "A rainforest hill village known for lush biodiversity and dramatic sunset viewpoints.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "kodachadri",
+      "name": "Kodachadri",
+      "kn": "ಕೊಡಚಾದ್ರಿ",
+      "region": "Chikkamagaluru & Shivamogga",
+      "categories": [
+        "Hill",
+        "Adventure",
+        "Nature"
+      ],
+      "location": "Hosanagara taluk, Shivamogga",
+      "description": "A rugged Western Ghats peak with grasslands, forests and panoramic mountain scenery.",
+      "image": "/photos/kodachadri.webp",
+      "attribution": {
+        "image": "/photos/kodachadri.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Kodachadri.JPG",
+        "title": "Kodachadri.JPG",
+        "author": "Magentic Manifestations",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "active": 1
+    },
+    {
+      "id": "kundadri",
+      "name": "Kundadri",
+      "kn": "ಕುಂದಾದ್ರಿ",
+      "region": "Chikkamagaluru & Shivamogga",
+      "categories": [
+        "Hill",
+        "Temple",
+        "Nature"
+      ],
+      "location": "Near Agumbe, Shivamogga",
+      "description": "A rocky hilltop with a Jain temple and wide views over the surrounding rainforest.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "sakrebailu",
+      "name": "Sakrebailu",
+      "kn": "ಸಕ್ರೆಬೈಲು",
+      "region": "Chikkamagaluru & Shivamogga",
+      "categories": [
+        "Nature",
+        "Family"
+      ],
+      "location": "Near Shivamogga",
+      "description": "A riverside elephant camp on the Tunga, where visits follow official schedules and rules.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "hampi",
+      "name": "Hampi",
+      "kn": "ಹಂಪಿ",
+      "region": "Hampi & North Karnataka",
+      "categories": [
+        "Heritage",
+        "Temple",
+        "Family"
+      ],
+      "location": "Vijayanagara district",
+      "description": "A UNESCO-listed landscape of Vijayanagara ruins, boulder hills and historic temple complexes.",
+      "image": "/photos/hampi.webp",
+      "attribution": {
+        "image": "/photos/hampi.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Stone_Chariot_at_Hampi%2C_Karnataka.jpg",
+        "title": "Stone Chariot at Hampi, Karnataka.jpg",
+        "author": "Abhinandan Patil",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "vijaya-vittala-temple",
+      "name": "Vijaya Vittala Temple",
+      "kn": "ವಿಜಯ ವಿಠ್ಠಲ ದೇವಾಲಯ",
+      "region": "Hampi & North Karnataka",
+      "categories": [
+        "Heritage",
+        "Temple"
+      ],
+      "location": "Hampi, Vijayanagara",
+      "description": "The renowned Vijayanagara temple complex, celebrated for its richly carved stone architecture.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "stone-chariot",
+      "name": "Stone Chariot",
+      "kn": "ಕಲ್ಲಿನ ರಥ",
+      "region": "Hampi & North Karnataka",
+      "categories": [
+        "Heritage",
+        "Temple",
+        "Family"
+      ],
+      "location": "Vittala Temple, Hampi",
+      "description": "The iconic stone shrine shaped like a chariot in the Vittala Temple complex.",
+      "image": "/photos/stone-chariot.webp",
+      "attribution": {
+        "image": "/photos/stone-chariot.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Stone_Chariot_at_Hampi%2C_Karnataka.jpg",
+        "title": "Stone Chariot at Hampi, Karnataka.jpg",
+        "author": "Abhinandan Patil",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "anegundi",
+      "name": "Anegundi",
+      "kn": "ಆನೆಗುಂದಿ",
+      "region": "Hampi & North Karnataka",
+      "categories": [
+        "Heritage",
+        "Nature",
+        "Temple"
+      ],
+      "location": "Gangavathi taluk, Koppal",
+      "description": "A historic village across the Tungabhadra, surrounded by rocky hills and sacred landscapes.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "badami",
+      "name": "Badami",
+      "kn": "ಬಾದಾಮಿ",
+      "region": "Hampi & North Karnataka",
+      "categories": [
+        "Heritage",
+        "Temple",
+        "Family"
+      ],
+      "location": "Badami, Bagalkot district",
+      "description": "Red sandstone cliffs, cave temples and the Agastya Lake make for a striking heritage visit.",
+      "image": "/photos/badami.webp",
+      "attribution": {
+        "image": "/photos/badami.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:BadamiCaves87.JPG",
+        "title": "BadamiCaves87.JPG",
+        "author": "Sanyam Bahga",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "active": 1
+    },
+    {
+      "id": "aihole",
+      "name": "Aihole",
+      "kn": "ಐಹೊಳೆ",
+      "region": "Hampi & North Karnataka",
+      "categories": [
+        "Heritage",
+        "Temple"
+      ],
+      "location": "Hungund taluk, Bagalkot",
+      "description": "A historic cluster of early Chalukya temples showcasing evolving architectural styles.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "pattadakal",
+      "name": "Pattadakal",
+      "kn": "ಪಟ್ಟದಕಲ್ಲು",
+      "region": "Hampi & North Karnataka",
+      "categories": [
+        "Heritage",
+        "Temple"
+      ],
+      "location": "Badami taluk, Bagalkot",
+      "description": "A UNESCO-listed group of Chalukya monuments with impressive sculpted temple architecture.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "gol-gumbaz",
+      "name": "Gol Gumbaz",
+      "kn": "ಗೋಲ್ ಗುಂಬಜ್",
+      "region": "Hampi & North Karnataka",
+      "categories": [
+        "Heritage",
+        "Family"
+      ],
+      "location": "Vijayapura, Vijayapura district",
+      "description": "The monumental mausoleum of Mohammed Adil Shah, known for its enormous dome.",
+      "image": "/photos/gol-gumbaz.webp",
+      "attribution": {
+        "image": "/photos/gol-gumbaz.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Gol_Gumbaz.jpg",
+        "title": "Gol Gumbaz.jpg",
+        "author": "Amith",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "active": 1
+    },
+    {
+      "id": "bidar-fort",
+      "name": "Bidar Fort",
+      "kn": "ಬೀದರ್ ಕೋಟೆ",
+      "region": "Hampi & North Karnataka",
+      "categories": [
+        "Heritage",
+        "Family"
+      ],
+      "location": "Bidar, Bidar district",
+      "description": "A historic Deccan fort complex with imposing gateways and surviving palace structures.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "lakkundi",
+      "name": "Lakkundi",
+      "kn": "ಲಕ್ಕುಂಡಿ",
+      "region": "Hampi & North Karnataka",
+      "categories": [
+        "Heritage",
+        "Temple"
+      ],
+      "location": "Gadag district",
+      "description": "A village celebrated for carved medieval temples and historic stepped wells.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "kudalasangama",
+      "name": "Kudalasangama",
+      "kn": "ಕೂಡಲಸಂಗಮ",
+      "region": "Hampi & North Karnataka",
+      "categories": [
+        "Temple",
+        "Heritage",
+        "Family"
+      ],
+      "location": "Bagalkot district",
+      "description": "A pilgrimage centre at the confluence of the Krishna and Malaprabha rivers.",
+      "image": "/photos/kudalasangama.webp",
+      "attribution": {
+        "image": "/photos/kudalasangama.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Kudalasangama.jpg",
+        "title": "Kudalasangama.jpg",
+        "author": "Manjunath nikt at English Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": ""
+      },
+      "active": 1
+    },
+    {
+      "id": "bangalore-palace",
+      "name": "Bangalore Palace",
+      "kn": "ಬೆಂಗಳೂರು ಅರಮನೆ",
+      "region": "Bengaluru & Surrounding",
+      "categories": [
+        "Heritage",
+        "Family"
+      ],
+      "location": "Bengaluru, Bengaluru Urban",
+      "description": "A distinctive palace inspired by Tudor-style architecture, with landscaped surroundings.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "lalbagh",
+      "name": "Lalbagh",
+      "kn": "ಲಾಲ್‌ಬಾಗ್",
+      "region": "Bengaluru & Surrounding",
+      "categories": [
+        "Nature",
+        "Family"
+      ],
+      "location": "Bengaluru, Bengaluru Urban",
+      "description": "A historic botanical garden with a glasshouse, lake and an impressive collection of plants.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "cubbon-park",
+      "name": "Cubbon Park",
+      "kn": "ಕಬ್ಬನ್ ಉದ್ಯಾನ",
+      "region": "Bengaluru & Surrounding",
+      "categories": [
+        "Nature",
+        "Family"
+      ],
+      "location": "Bengaluru, Bengaluru Urban",
+      "description": "A green urban retreat with tree-lined walks and heritage buildings in central Bengaluru.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "nandi-hills",
+      "name": "Nandi Hills",
+      "kn": "ನಂದಿ ಬೆಟ್ಟ",
+      "region": "Bengaluru & Surrounding",
+      "categories": [
+        "Hill",
+        "Nature",
+        "Family"
+      ],
+      "location": "Chikkaballapur district",
+      "description": "A hilltop getaway featuring sunrise vistas, historic structures and winding mountain roads.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "skandagiri",
+      "name": "Skandagiri",
+      "kn": "ಸ್ಕಂದಗಿರಿ",
+      "region": "Bengaluru & Surrounding",
+      "categories": [
+        "Hill",
+        "Adventure",
+        "Nature"
+      ],
+      "location": "Chikkaballapur district",
+      "description": "A popular rocky hill trek near Bengaluru requiring approved trekking access.",
+      "image": "/photos/skandagiri.webp",
+      "attribution": {
+        "image": "/photos/skandagiri.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Skandagiri.jpg",
+        "title": "Skandagiri.jpg",
+        "author": "Vijets at English Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": ""
+      },
+      "active": 1
+    },
+    {
+      "id": "mekedatu",
+      "name": "Mekedatu",
+      "kn": "ಮೇಕೆದಾಟು",
+      "region": "Bengaluru & Surrounding",
+      "categories": [
+        "Nature",
+        "Adventure"
+      ],
+      "location": "Kanakapura taluk, Ramanagara",
+      "description": "A dramatic rocky gorge on the Kaveri River; visitors should remain in permitted viewing areas.",
+      "image": "/photos/mekedatu.webp",
+      "attribution": {
+        "image": "/photos/mekedatu.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Mekedat.jpg",
+        "title": "Mekedat.jpg",
+        "author": "Madzmadz. Madzmadz at en.wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "active": 1
+    },
+    {
+      "id": "shivagange",
+      "name": "Shivagange",
+      "kn": "ಶಿವಗಂಗೆ",
+      "region": "Bengaluru & Surrounding",
+      "categories": [
+        "Hill",
+        "Temple",
+        "Adventure"
+      ],
+      "location": "Nelamangala taluk, Bengaluru Rural",
+      "description": "A sacred rocky hill with temples and a climbing trail, best explored in suitable conditions.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "savandurga",
+      "name": "Savandurga",
+      "kn": "ಸಾವನದುರ್ಗ",
+      "region": "Bengaluru & Surrounding",
+      "categories": [
+        "Hill",
+        "Adventure",
+        "Nature"
+      ],
+      "location": "Magadi taluk, Ramanagara",
+      "description": "An immense granite hill and forest landscape with challenging trekking routes.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "belur",
+      "name": "Belur",
+      "kn": "ಬೇಲೂರು",
+      "region": "Hassan & Other Regions",
+      "categories": [
+        "Heritage",
+        "Temple",
+        "Family"
+      ],
+      "location": "Belur, Hassan district",
+      "description": "The Chennakeshava temple is a masterpiece of Hoysala carving and part of a UNESCO heritage ensemble.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "halebidu",
+      "name": "Halebidu",
+      "kn": "ಹಳೇಬೀಡು",
+      "region": "Hassan & Other Regions",
+      "categories": [
+        "Heritage",
+        "Temple",
+        "Family"
+      ],
+      "location": "Belur taluk, Hassan",
+      "description": "The Hoysaleswara temple is renowned for elaborate sculptural panels and Hoysala architecture.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "shravanabelagola",
+      "name": "Shravanabelagola",
+      "kn": "ಶ್ರವಣಬೆಳಗೊಳ",
+      "region": "Hassan & Other Regions",
+      "categories": [
+        "Temple",
+        "Heritage",
+        "Family"
+      ],
+      "location": "Channarayapatna taluk, Hassan",
+      "description": "An important Jain pilgrimage centre with the monumental Gomateshwara statue atop Vindhyagiri.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "melukote",
+      "name": "Melukote",
+      "kn": "ಮೇಲುಕೋಟೆ",
+      "region": "Hassan & Other Regions",
+      "categories": [
+        "Temple",
+        "Heritage",
+        "Family"
+      ],
+      "location": "Pandavapura taluk, Mandya",
+      "description": "A sacred hill town of historic temples, stone streets and panoramic views.",
+      "image": "/photos/melukote.webp",
+      "attribution": {
+        "image": "/photos/melukote.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Melukotetemple.jpg",
+        "title": "Melukotetemple.jpg",
+        "author": "Philanthropist 1",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "active": 1
+    },
+    {
+      "id": "chitradurga-fort",
+      "name": "Chitradurga Fort",
+      "kn": "ಚಿತ್ರದುರ್ಗ ಕೋಟೆ",
+      "region": "Hassan & Other Regions",
+      "categories": [
+        "Heritage",
+        "Adventure",
+        "Family"
+      ],
+      "location": "Chitradurga district",
+      "description": "A remarkable hill fort of stone gateways, defensive walls and boulder-strewn terrain.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "devarayanadurga",
+      "name": "Devarayanadurga",
+      "kn": "ದೇವರಾಯನದುರ್ಗ",
+      "region": "Hassan & Other Regions",
+      "categories": [
+        "Hill",
+        "Temple",
+        "Nature"
+      ],
+      "location": "Tumakuru district",
+      "description": "Forest-covered rocky hills with hilltop temples and peaceful viewpoints.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    },
+    {
+      "id": "mm-hills",
+      "name": "MM Hills",
+      "kn": "ಮಲೆ ಮಹದೇಶ್ವರ ಬೆಟ್ಟ",
+      "region": "Hassan & Other Regions",
+      "categories": [
+        "Temple",
+        "Hill",
+        "Nature"
+      ],
+      "location": "Hanur taluk, Chamarajanagar",
+      "description": "A forested hill pilgrimage centre dedicated to Male Mahadeshwara.",
+      "image": "",
+      "attribution": {},
+      "active": 1
+    }
+  ],
+  "packages": [
+    {
+      "id": "coastal-highlights",
+      "name": "Coastal Highlights",
+      "kn": "ಕರಾವಳಿ ಪ್ರವಾಸ",
+      "days": 1,
+      "styles": [
+        "Family Trip",
+        "Couple Trip",
+        "Friends Trip",
+        "Pilgrimage Trip"
+      ],
+      "destinations": [
+        "gokarna",
+        "mirjan-fort",
+        "yana"
+      ],
+      "itinerary": [
+        "Depart from Ankola or Gokarna; explore Gokarna, Mirjan Fort and Yana as travel time permits. Return to the agreed drop-off."
+      ],
+      "vehicle": "Selected according to group size; confirmed after enquiry.",
+      "hotel": "Not included in a day trip.",
+      "meals": "Meal plan agreed in quotation; not automatically included.",
+      "inclusions": "Trip planning, vehicle and driver arrangements as stated in the confirmed quotation.",
+      "exclusions": "Unconfirmed hotel and meals, entry tickets, permits, personal expenses and other items not listed in the quotation.",
+      "price": null,
+      "image": "/photos/gokarna.webp",
+      "active": 1
+    },
+    {
+      "id": "sacred-shores",
+      "name": "Sacred Shores",
+      "kn": "ಪವಿತ್ರ ಕರಾವಳಿ",
+      "days": 2,
+      "styles": [
+        "Family Trip",
+        "Pilgrimage Trip"
+      ],
+      "destinations": [
+        "gokarna",
+        "murudeshwar",
+        "idagunji",
+        "honnavar"
+      ],
+      "itinerary": [
+        "Gokarna temple and beach, Mirjan Fort (optional); overnight near Gokarna or Honnavar.",
+        "Idagunji and Murudeshwar; optional Honnavar backwaters, then return."
+      ],
+      "vehicle": "Selected according to group size; confirmed after enquiry.",
+      "hotel": "Hotel category and room allocation agreed in the quotation. No property confirmed yet.",
+      "meals": "Meal plan agreed in quotation; not automatically included.",
+      "inclusions": "Trip planning, vehicle and driver arrangements as stated in the confirmed quotation.",
+      "exclusions": "Unconfirmed hotel and meals, entry tickets, permits, personal expenses and other items not listed in the quotation.",
+      "price": null,
+      "image": "/photos/gokarna.webp",
+      "active": 1
+    },
+    {
+      "id": "waterfalls-wild-coast",
+      "name": "Waterfalls & Wild Coast",
+      "kn": "ಜಲಪಾತ ಮತ್ತು ಕರಾವಳಿ",
+      "days": 3,
+      "styles": [
+        "Friends Trip",
+        "Couple Trip",
+        "Family Trip"
+      ],
+      "destinations": [
+        "yana",
+        "vibhuti-falls",
+        "jog-falls",
+        "gokarna",
+        "honnavar"
+      ],
+      "itinerary": [
+        "Gokarna coastal highlights and overnight stay.",
+        "Yana and Vibhuti Falls when accessible; return for overnight.",
+        "Jog Falls; Honnavar stop if timing permits; return."
+      ],
+      "vehicle": "Selected according to group size; confirmed after enquiry.",
+      "hotel": "Hotel category and room allocation agreed in the quotation. No property confirmed yet.",
+      "meals": "Meal plan agreed in quotation; not automatically included.",
+      "inclusions": "Trip planning, vehicle and driver arrangements as stated in the confirmed quotation.",
+      "exclusions": "Unconfirmed hotel and meals, entry tickets, permits, personal expenses and other items not listed in the quotation.",
+      "price": null,
+      "image": "/photos/yana.webp",
+      "active": 1
+    },
+    {
+      "id": "coorg-mysuru-escape",
+      "name": "Coorg & Mysuru Escape",
+      "kn": "ಕೊಡಗು ಮತ್ತು ಮೈಸೂರು ಪ್ರವಾಸ",
+      "days": 4,
+      "styles": [
+        "Couple Trip",
+        "Family Trip",
+        "Friends Trip"
+      ],
+      "destinations": [
+        "mysore-palace",
+        "chamundi-hills",
+        "madikeri",
+        "abbey-falls",
+        "rajas-seat",
+        "dubare"
+      ],
+      "itinerary": [
+        "Travel to Mysuru from your agreed pickup and check in.",
+        "Mysore Palace and Chamundi Hills; transfer to Coorg.",
+        "Madikeri, Abbey Falls and Raja’s Seat.",
+        "Dubare if operating; travel to agreed drop-off."
+      ],
+      "vehicle": "Selected according to group size; confirmed after enquiry.",
+      "hotel": "Hotel category and room allocation agreed in the quotation. No property confirmed yet.",
+      "meals": "Meal plan agreed in quotation; not automatically included.",
+      "inclusions": "Trip planning, vehicle and driver arrangements as stated in the confirmed quotation.",
+      "exclusions": "Unconfirmed hotel and meals, entry tickets, permits, personal expenses and other items not listed in the quotation.",
+      "price": null,
+      "image": "/photos/mysore-palace.webp",
+      "active": 1
+    },
+    {
+      "id": "karnataka-heritage-trail",
+      "name": "Karnataka Heritage Trail",
+      "kn": "ಕರ್ನಾಟಕ ಪರಂಪರೆ ಪ್ರವಾಸ",
+      "days": 7,
+      "styles": [
+        "Family Trip",
+        "Friends Trip",
+        "Pilgrimage Trip"
+      ],
+      "destinations": [
+        "hampi",
+        "vijaya-vittala-temple",
+        "stone-chariot",
+        "anegundi",
+        "badami",
+        "aihole",
+        "pattadakal",
+        "gol-gumbaz"
+      ],
+      "itinerary": [
+        "Travel to Hampi and check in.",
+        "Hampi temple and monument highlights.",
+        "Vittala Temple, Stone Chariot and Anegundi.",
+        "Travel to Badami and visit the cave temples.",
+        "Aihole and Pattadakal monuments.",
+        "Travel to Vijayapura and visit Gol Gumbaz.",
+        "Return to the agreed destination; route adjusted for pickup city."
+      ],
+      "vehicle": "Selected according to group size; confirmed after enquiry.",
+      "hotel": "Hotel category and room allocation agreed in the quotation. No property confirmed yet.",
+      "meals": "Meal plan agreed in quotation; not automatically included.",
+      "inclusions": "Trip planning, vehicle and driver arrangements as stated in the confirmed quotation.",
+      "exclusions": "Unconfirmed hotel and meals, entry tickets, permits, personal expenses and other items not listed in the quotation.",
+      "price": null,
+      "image": "/photos/hampi.webp",
+      "active": 1
+    },
+    {
+      "id": "build-your-own-karnataka-trip",
+      "name": "Build Your Own Karnataka Trip",
+      "kn": "ನಿಮ್ಮದೇ ಪ್ರವಾಸ ರೂಪಿಸಿ",
+      "days": 0,
+      "styles": [
+        "Family Trip",
+        "Couple Trip",
+        "Friends Trip",
+        "Pilgrimage Trip"
+      ],
+      "destinations": [],
+      "itinerary": [
+        "Choose your destinations and dates; our team will prepare a feasible day-wise itinerary."
+      ],
+      "vehicle": "Selected according to group size; confirmed after enquiry.",
+      "hotel": "Hotel category and room allocation agreed in the quotation. No property confirmed yet.",
+      "meals": "Meal plan agreed in quotation; not automatically included.",
+      "inclusions": "Trip planning, vehicle and driver arrangements as stated in the confirmed quotation.",
+      "exclusions": "Unconfirmed hotel and meals, entry tickets, permits, personal expenses and other items not listed in the quotation.",
+      "price": null,
+      "image": "",
+      "active": 1
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "hatchback",
+      "name": "Hatchback",
+      "kn": "ಹ್ಯಾಚ್‌ಬ್ಯಾಕ್",
+      "seats": 4,
+      "luggage": "Compact luggage",
+      "description": "Ideal for short local journeys and small groups.",
+      "image": "",
+      "attribution": {},
+      "availability": "on request",
+      "active": 1
+    },
+    {
+      "id": "sedan",
+      "name": "Sedan",
+      "kn": "ಸೆಡಾನ್",
+      "seats": 4,
+      "luggage": "Small to medium luggage",
+      "description": "Comfortable road travel for couples and small families.",
+      "image": "",
+      "attribution": {},
+      "availability": "on request",
+      "active": 1
+    },
+    {
+      "id": "suv",
+      "name": "SUV",
+      "kn": "ಎಸ್‌ಯುವಿ",
+      "seats": 5,
+      "luggage": "Medium luggage",
+      "description": "Extra room and flexibility on longer road journeys.",
+      "image": "",
+      "attribution": {},
+      "availability": "on request",
+      "active": 1
+    },
+    {
+      "id": "7-seater",
+      "name": "7-Seater",
+      "kn": "7 ಆಸನಗಳ ವಾಹನ",
+      "seats": 6,
+      "luggage": "Depends on seat configuration",
+      "description": "For larger families or small groups.",
+      "image": "",
+      "attribution": {},
+      "availability": "on request",
+      "active": 1
+    },
+    {
+      "id": "tempo-traveller",
+      "name": "Tempo Traveller",
+      "kn": "ಟೆಂಪೋ ಟ್ರಾವೆಲರ್",
+      "seats": 12,
+      "luggage": "Model-dependent luggage",
+      "description": "Group trips with a comfortable shared vehicle.",
+      "image": "",
+      "attribution": {},
+      "availability": "on request",
+      "active": 1
+    },
+    {
+      "id": "mini-bus",
+      "name": "Mini Bus",
+      "kn": "ಮಿನಿ ಬಸ್",
+      "seats": 25,
+      "luggage": "Model-dependent luggage",
+      "description": "Group excursions and institutional travel.",
+      "image": "",
+      "attribution": {},
+      "availability": "on request",
+      "active": 1
+    },
+    {
+      "id": "bus",
+      "name": "Bus",
+      "kn": "ಬಸ್",
+      "seats": 40,
+      "luggage": "Model-dependent luggage compartment",
+      "description": "Larger groups, educational tours and events.",
+      "image": "",
+      "attribution": {},
+      "availability": "on request",
+      "active": 1
+    }
+  ]
+}

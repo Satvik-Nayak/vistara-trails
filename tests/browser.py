@@ -1,0 +1,67 @@
+from playwright.sync_api import sync_playwright
+import pathlib, json
+out=pathlib.Path('test-results')
+with sync_playwright() as p:
+    browser=p.chromium.launch(executable_path=__import__('os').environ.get('CHROMIUM_PATH') or None,headless=True,args=['--no-sandbox'])
+    page=browser.new_page(viewport={'width':1440,'height':1000},device_scale_factor=1)
+    errors=[]
+    page.on('pageerror',lambda e:errors.append(str(e)))
+    page.goto('http://127.0.0.1:4173/',wait_until='networkidle')
+    page.screenshot(path=str(out/'desktop-home.png'),full_page=False)
+    print('HOME:',page.title(),page.locator('h1').inner_text())
+    assert page.locator('h1').count()==1
+    assert page.locator('main img').evaluate_all('(imgs)=>imgs.filter(x=>x.complete&&!x.naturalWidth).length')==0
+    page.goto('http://127.0.0.1:4173/destinations',wait_until='networkidle')
+    assert page.locator('.destination-card').count()==74
+    page.get_by_label('Search destinations').fill('Gokarna')
+    assert page.locator('.destination-card').count()==1
+    page.locator('.destination-card').first.click()
+    page.wait_for_load_state('networkidle')
+    assert 'Gokarna' in page.locator('h1').inner_text()
+    page.get_by_role('link',name='Add to my trip').click()
+    page.wait_for_load_state('networkidle')
+    page.locator('.add-destination select').select_option('mirjan-fort')
+    page.get_by_role('button',name='+ Add',exact=True).click()
+    assert page.locator('.selected-route li').count()==2
+    page.get_by_label('Full name').fill('Browser Test')
+    page.get_by_label('Phone number').fill('+919999999999')
+    page.locator('.consent input').check()
+    page.screenshot(path=str(out/'trip-planner.png'),full_page=True)
+    page.get_by_role('button',name='Submit enquiry').click()
+    page.get_by_text('Enquiry received',exact=True).wait_for()
+    text=page.locator('.receipt-fields strong').all_inner_texts()
+    bid,key=text
+    print('BROWSER ENQUIRY STORED:',bid)
+    page.goto('http://127.0.0.1:4173/track',wait_until='networkidle')
+    page.get_by_label('Booking ID').fill(bid)
+    page.get_by_label('Private tracking key').fill(key)
+    page.get_by_role('button',name='Check status').click()
+    page.get_by_text('Received',exact=True).wait_for()
+    page.goto('http://127.0.0.1:4173/admin',wait_until='networkidle')
+    page.get_by_label('Administrator email').fill('integration@example.invalid')
+    page.get_by_label('Password',exact=True).fill('INTEGRATION-ONLY-TEST-Password')
+    page.get_by_role('button',name='Sign in').click()
+    page.get_by_text('Booking overview',exact=True).wait_for()
+    page.screenshot(path=str(out/'admin-dashboard.png'),full_page=True)
+    page.get_by_role('button',name='Bookings & enquiries').click()
+    page.get_by_text(bid,exact=False).wait_for()
+    page.get_by_role('button',name='Manage').first.click()
+    page.get_by_label('Estimated quotation (INR)').fill('16000')
+    page.get_by_label('Booking status').select_option('Quotation sent')
+    page.get_by_role('button',name='Save booking').click()
+    page.locator('.table-scroll .status').filter(has_text='Quotation sent').wait_for()
+    page.get_by_role('button',name='Sign out').click()
+    page.get_by_text('Administrator sign in',exact=True).wait_for()
+    mobile=browser.new_page(viewport={'width':390,'height':844},device_scale_factor=1,is_mobile=True,has_touch=True)
+    mobile.goto('http://127.0.0.1:4173/',wait_until='networkidle')
+    mobile.screenshot(path=str(out/'mobile-home.png'),full_page=False)
+    assert mobile.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
+    mobile.get_by_role('button',name='Toggle menu').click()
+    assert mobile.get_by_role('navigation').is_visible()
+    mobile.get_by_role('button',name='ಕನ್ನಡ').click()
+    assert mobile.locator('html').get_attribute('lang')=='kn'
+    mobile.screenshot(path=str(out/'mobile-kannada.png'),full_page=False)
+    print('PAGE ERRORS:',errors)
+    assert not errors,errors
+    print('Browser workflow passed.')
+    browser.close()
